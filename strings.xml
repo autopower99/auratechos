@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AuraCast Player</string>
+    <string name="default_terminal_url">https://auracastos.ai.studio/?mode=terminal&amp;kiosk=1</string>
+</resources>
